@@ -1,0 +1,6 @@
+@DishService_HostAddress = http://localhost:5088
+
+GET {{DishService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

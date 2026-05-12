@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DishService/DishService.csproj" />
+  <Project Path="IngredientService/IngredientService.csproj" />
+</Solution>
